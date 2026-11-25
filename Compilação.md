@@ -12,3 +12,10 @@
 ```bash
 git clone https://github.com/fydelis2025/FydelisTechOS-V4.git
 cd FydelisTechOS-V4
+
+Compilar
+
+make clean
+make
+
+make run
